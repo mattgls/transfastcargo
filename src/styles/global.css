@@ -30,8 +30,13 @@ html {
   scroll-padding-top: 90px;
 }
 
+html {
+  overflow-x: hidden;
+}
+
 body {
   margin: 0;
+  overflow-x: hidden;
   font-family: "Orbitron", system-ui, -apple-system, sans-serif;
   font-weight: 300;
   background: var(--kargo-white);
@@ -143,7 +148,7 @@ main { padding-top: 82px; }
 
 .container {
   margin: 0 auto;
-  max-width: var(--max-w);
+  max-width: min(var(--max-w), 100vw);
   padding: 0 16px;
 }
 
@@ -724,4 +729,9 @@ main { padding-top: 82px; }
   margin-top: 16px;
   font-size: 15px;
   text-align: center;
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
 }
