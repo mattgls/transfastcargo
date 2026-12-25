@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://transfastcargo.fr',
+  site: 'https://mgui.fr',
   markdown: {
     shiki: {
       theme: 'github-light',
